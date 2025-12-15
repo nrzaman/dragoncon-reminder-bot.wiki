@@ -24,3 +24,8 @@ brew install gradle
 ```
 export DISCORD_TOKEN="YOUR TOKEN HERE"
 ```
+3. Grab a [Discord Channel ID](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID#h_01HRSTXPS5FMK2A5SMVSX4JW4E) from the Discord channel that you'd like the bot to be available in.
+4. Copy the channel ID and add it to your environment variables by using the following command in Terminal:
+```
+export DISCORD_CHANNEL_ID="YOUR CHANNEL ID HERE"
+```
