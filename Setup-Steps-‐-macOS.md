@@ -17,3 +17,10 @@ git clone git@github.com:nrzaman/dragoncon-reminder-bot.git
 ```
 brew install gradle
 ```
+
+# Environment Variables
+1. Grab a [Discord Bot Token](https://discordgsm.com/guide/how-to-get-a-discord-bot-token) from your Discord server.
+2. Copy the generated token and add it to your environment variables by using the following command in Terminal:
+```
+export DISCORD_TOKEN="YOUR TOKEN HERE"
+```
