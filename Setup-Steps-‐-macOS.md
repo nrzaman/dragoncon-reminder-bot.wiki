@@ -29,3 +29,9 @@ export DISCORD_TOKEN="YOUR TOKEN HERE"
 ```
 export DISCORD_CHANNEL_ID="YOUR CHANNEL ID HERE"
 ```
+
+# Troubleshooting
+If you are attempting to build this code in VS code and are seeing issues recognizing the `org.jsoup` and/or `net.dv8tion.jda` dependencies, please attempt the following:
+1. Open the Command Palette by using the keyboard shortcut `Cmd + Shift + P`.
+2. Run the following command: `Java: Reload Projects`.
+3. If the above command does not resolve the issue, please try the following command: `Java: Clean Java Language Server Workspace`.
