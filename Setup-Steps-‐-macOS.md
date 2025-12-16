@@ -18,6 +18,25 @@ git clone git@github.com:nrzaman/dragoncon-reminder-bot.git
 brew install gradle
 ```
 
+# Docker
+1. Open a Terminal window (or use an existing one you have open).
+2. Install **Docker** by running:
+```
+brew install docker
+```
+3. Install **Colima** by running:
+```
+brew install colima
+```
+4. Run the following command to start **Docker**:
+```
+colima start
+```
+5. Confirm that **Docker** is running by running the following command in Terminal:
+```
+docker ps
+```
+
 # Environment Variables
 1. Grab a [Discord Bot Token](https://discordgsm.com/guide/how-to-get-a-discord-bot-token) from your Discord server.
 2. Copy the generated token and add it to your environment variables by using the following command in Terminal:
