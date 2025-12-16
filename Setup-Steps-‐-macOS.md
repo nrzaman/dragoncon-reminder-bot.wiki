@@ -50,7 +50,7 @@ export DISCORD_CHANNEL_ID="YOUR CHANNEL ID HERE"
 ```
 
 If you do not want to do either of the above, you may also leverage the example environment file to configure your environment variables:
-```bash
+```
    cp .env.example .env
 ```
 Edit `.env` and add your Discord credentials.
