@@ -49,7 +49,7 @@ export DISCORD_TOKEN="YOUR TOKEN HERE"
 export DISCORD_CHANNEL_ID="YOUR CHANNEL ID HERE"
 ```
 
-You may also leverage the example environment file to configure your environment variables:
+If you do not want to do either of the above, you may also leverage the example environment file to configure your environment variables:
 ```bash
    cp .env.example .env
 ```
