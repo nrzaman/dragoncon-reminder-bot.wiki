@@ -49,6 +49,12 @@ export DISCORD_TOKEN="YOUR TOKEN HERE"
 export DISCORD_CHANNEL_ID="YOUR CHANNEL ID HERE"
 ```
 
+You may also leverage the example environment file to configure your environment variables:
+```bash
+   cp .env.example .env
+```
+Edit `.env` and add your Discord credentials.
+
 # Troubleshooting
 If you are attempting to build this code in VS code and are seeing issues recognizing the `org.jsoup` and/or `net.dv8tion.jda` dependencies, please attempt the following:
 1. Open the Command Palette by using the keyboard shortcut `Cmd + Shift + P`.
